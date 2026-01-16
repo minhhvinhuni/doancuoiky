@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/style/main.css" />
+    <link
+      rel="stylesheet"
+      href="./assets/fonts/fontawesome/fontawesome-free-7.1.0-web/fontawesome-free-7.1.0-web/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="./assets/bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+    <title>Do an cuoi ky</title>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark py-3 fs-5 sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <img
+            src="./assets/img/Logo-Truong-DH-Vinh-VinhUni.webp"
+            alt="Logo"
+            style="width: 70px; height: auto"
+          />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbar">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">
+                <i class="fa-solid fa-house me-1"></i>Trang chủ
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about-us.html">Giới thiệu</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Sản phẩm</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Khuyến mại</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Tin tức</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link active" href="#">
+                <i class="fa-solid fa-user"></i>
+                Đăng ký | Đăng nhập
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container-fluid bg-body-secondary py-3">
+      <h4 class="text-secondary ms-4">
+        <a href="index.html" class="text-secondary">Trang chủ </a>/ tài khoản
+      </h4>
+    </div>
+
+    <!-- ĐĂNG NHẬP -->
+    <div class="container my-5">
+      <div class="row">
+        <div class="col-12 col-md-6 mx-auto">
+          <div class="border p-4">
+            <h5 class="fw-bold mb-3">ĐĂNG NHẬP</h5>
+
+            <div class="mb-3">
+              <label for="username" class="form-label">
+                Tên tài khoản hoặc địa chỉ email *
+              </label>
+              <input type="text" id="username" class="form-control" />
+            </div>
+
+            <div class="mb-3">
+              <label for="password" class="form-label">Mật khẩu *</label>
+              <input type="password" id="password" class="form-control" />
+            </div>
+
+            <div class="d-flex align-items-center gap-3">
+              <button class="btn btn-outline-dark btn-sm">Đăng Nhập</button>
+
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="remember" />
+                <label for="remember" class="form-check-label small">
+                  Nhớ mật khẩu
+                </label>
+              </div>
+
+              <a href="#" class="small text-decoration-none text-dark">
+                Quên mật khẩu ?
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ĐĂNG KÝ -->
+    <div class="container mb-5">
+      <div class="row">
+        <div class="col-12 col-md-6 mx-auto">
+          <div class="border p-4">
+            <h5 class="fw-bold mb-3">ĐĂNG KÝ</h5>
+
+            <div class="mb-3">
+              <label for="reg_username" class="form-label"
+                >Tên tài khoản hoặc địa chỉ email *</label
+              >
+              <input type="text" id="reg_username" class="form-control" />
+            </div>
+
+            <p class="small text-muted">
+              Một mật khẩu sẽ được gửi đến địa chỉ email của bạn.
+            </p>
+
+            <p class="small text-muted">
+              Thông tin cá nhân của bạn sẽ được sử dụng để tăng trải nghiệm sử
+              dụng website, quản lý truy cập vào tài khoản của bạn, và cho các
+              mục đích cụ thể khác.
+            </p>
+
+            <button class="btn btn-outline-dark btn-sm">Đăng Ký</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-light pt-4 pb-4 mt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <h6 class="fw-bold mb-3 text-uppercase">HỆ THỐNG CỬA HÀNG</h6>
+            <ul class="list-unstyled">
+              <li>
+                <i
+                  style="margin-right: 1.2px"
+                  class="fa-solid fa-location-dot"
+                ></i
+                >Chi nhánh Hà Nội: Số A, Phố B, Quận C
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot me-1"></i>Chi nhánh TP.HCM:
+                Số A, Đường B, Quận C
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot me-1"></i>36 Cửa hàng toàn
+                quốc
+                <a href="#" class="text-danger">(Xem chi tiết)</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone me-2"></i>Hotline CSKH: 1900 xxxx
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h6 class="fw-bold mb-3 text-uppercase">CHÍNH SÁCH</h6>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-dark text-decoration-none"
+                  >Chính sách đổi trả hàng</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-dark text-decoration-none"
+                  >Chính sách bảo hành sản phẩm</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-dark text-decoration-none"
+                  >Chính sách bảo mật thông tin</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-dark text-decoration-none"
+                  >Điều khoản sử dụng</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h6 class="fw-bold mb-3 text-uppercase">KẾT NỐI VÀ HỖ TRỢ</h6>
+            <div class="mb-3">
+              <a href="#" class="text-dark me-3 fs-4"
+                ><i class="fa-brands fa-facebook"></i
+              ></a>
+              <a href="#" class="text-dark me-3 fs-4"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="text-dark me-3 fs-4"
+                ><i class="fa-brands fa-youtube"></i
+              ></a>
+            </div>
+
+            <p class="small text-muted">Đăng ký nhận khuyến mại:</p>
+            <form class="d-flex">
+              <input
+                type="email"
+                class="form-control form-control-sm me-2"
+                placeholder="Email của bạn"
+              />
+              <button class="btn btn-dark btn-sm" type="submit">Đăng ký</button>
+            </form>
+          </div>
+        </div>
+
+        <hr />
+        <div class="row">
+          <div class="col-12 text-center">
+            <p class="mt-1 text-muted small">
+              &copy; 2025.
+              <img
+                src="./assets/img/Logo-Truong-DH-Vinh-VinhUni.webp"
+                alt="Logo"
+                style="width: 20px; height: auto"
+              />
+              Tất cả bản quyền thuộc về VinhUniShop.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

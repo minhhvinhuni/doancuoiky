@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./assets/style/main.css" />
+    <link
+      rel="stylesheet"
+      href="./assets/fonts/fontawesome/fontawesome-free-7.1.0-web/fontawesome-free-7.1.0-web/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="./assets/bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+    <title>Do an cuoi ky</title>
+  </head>
+
+  <body style="background: #a8a3a3">
+    <!-- NAVBAR -->
+    <nav
+      class="navbar navbar-expand-lg navbar-dark bg-dark py-3 fs-5 sticky-top"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="index.html">
+          <img
+            src="./assets/img/Logo-Truong-DH-Vinh-VinhUni.webp"
+            alt="Logo"
+            style="width: 70px; height: auto"
+          />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbar">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">
+                <i class="fa-solid fa-house me-1"></i>Trang chủ
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="about-us.html">Giới thiệu</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="products.html">Sản phẩm</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Khuyến mại</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Tin tức</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="login.html">
+                <i class="fa-solid fa-user"></i>
+                Đăng ký | Đăng nhập
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Sản Phẩm -->
+    <div class="container product-item">
+      <div class="row g-4">
+        <div
+          id="thumb-list"
+          class="col-md-2 flex-md-column text-center"
+          style="display: flex; gap: 16px"
+        >
+          <img src="" class="img-fluid thumb mb-3" />
+          <img src="" class="img-fluid thumb mb-3" />
+          <img src="" class="img-fluid thumb mb-3" />
+        </div>
+
+        <!-- Ảnh Chính -->
+        <div class="col-md-5 text-center">
+          <img
+            id="main-product-img"
+            src="./assets/img/shirts1.webp"
+            class="img-fluid main-img"
+          />
+        </div>
+
+        <!-- Thông Tin -->
+        <div class="col-md-5">
+          <h3 id="product-title" class="fw-bold"></h3>
+
+          <p id="product-price" class="mt-4 mb-4 price"></p>
+
+          <div id="size-area">
+            <strong class="fs-4">Size:</strong>
+            <button class="btn btn-outline-dark btn-sm ms-4 mb-1">M</button>
+            <button
+              class="btn btn-outline-dark btn-sm mx-2 mb-1"
+              style="width: 30px"
+            >
+              L
+            </button>
+            <button class="btn btn-outline-dark btn-sm mb-1">XL</button>
+          </div>
+
+          <div class="mb-3 d-flex align-items-center gap-2">
+            <strong class="my-5 fs-4">Số lượng:</strong>
+            <button
+              class="btn btn-outline-dark btn-sm ms-3 mt-2"
+              style="width: 27px"
+            >
+              -
+            </button>
+            <span class="fw-bold mx-2 mt-2">1</span>
+            <button class="btn btn-outline-dark btn-sm mt-2">+</button>
+          </div>
+
+          <button class="btn btn-dark mb-5 py-3 px-5">
+            <i class="fa-solid fa-bag-shopping"></i>
+            <span class="fw-bold small ms-2">MUA HÀNG</span>
+          </button>
+
+          <button class="btn btn-dark py-3 px-5 d-flex">
+            <i class="fa-solid fa-cart-plus mt-1"></i>
+            <span class="fw-bold small ms-3">THÊM VÀO GIỎ HÀNG</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mô Tả -->
+      <div class="mt-5">
+        <h3 class="fw-bold">Mô tả:</h3>
+        <div id="product-desc" class="mt-4" style="max-width: 900px"></div>
+      </div>
+
+      <!-- Đánh Giá -->
+      <h4 class="fw-bold mt-5">ĐÁNH GIÁ SẢN PHẨM (0)</h4>
+      <div class="mt-4 rating-box">
+        <div class="d-flex align-items-center gap-4">
+          <div>
+            <h4 class="fw-bold ms-3 mb-4">0 trên 5</h4>
+            <div class="fs-5 d-flex">
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+              <i class="fa-regular fa-star"></i>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="col-md-7 d-flex flex-wrap gap-3 ms-5">
+              <button class="btn btn-outline-dark btn-sm fw-bold">
+                Tất cả
+              </button>
+              <button
+                class="btn btn-outline-dark btn-sm fw-bold"
+                style="width: 57px"
+              >
+                5 Sao
+              </button>
+              <button
+                class="btn btn-outline-dark btn-sm fw-bold"
+                style="width: 57px"
+              >
+                4 Sao
+              </button>
+              <button
+                class="btn btn-outline-dark btn-sm fw-bold"
+                style="width: 57px"
+              >
+                3 Sao
+              </button>
+              <button
+                class="btn btn-outline-dark btn-sm fw-bold"
+                style="width: 57px"
+              >
+                2 Sao
+              </button>
+              <button
+                class="btn btn-outline-dark btn-sm fw-bold"
+                style="width: 57px"
+              >
+                1 Sao
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="bg-light pt-4 pb-4 mt-5">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <h6 class="fw-bold mb-3 text-uppercase">HỆ THỐNG CỬA HÀNG</h6>
+            <ul class="list-unstyled">
+              <li>
+                <i
+                  style="margin-right: 1.2px"
+                  class="fa-solid fa-location-dot"
+                ></i
+                >Chi nhánh Hà Nội: Số A, Phố B, Quận C
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot me-1"></i>Chi nhánh TP.HCM:
+                Số A, Đường B, Quận C
+              </li>
+              <li>
+                <i class="fa-solid fa-location-dot me-1"></i>36 Cửa hàng toàn
+                quốc
+                <a href="#" class="text-danger">(Xem chi tiết)</a>
+              </li>
+              <li>
+                <i class="fa-solid fa-phone me-2"></i>Hotline CSKH: 1900 xxxx
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h6 class="fw-bold mb-3 text-uppercase">CHÍNH SÁCH</h6>
+            <ul class="list-unstyled">
+              <li>
+                <a href="#" class="text-dark text-decoration-none"
+                  >Chính sách đổi trả hàng</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-dark text-decoration-none"
+                  >Chính sách bảo hành sản phẩm</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-dark text-decoration-none"
+                  >Chính sách bảo mật thông tin</a
+                >
+              </li>
+              <li>
+                <a href="#" class="text-dark text-decoration-none"
+                  >Điều khoản sử dụng</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-4 mb-3">
+            <h6 class="fw-bold mb-3 text-uppercase">KẾT NỐI VÀ HỖ TRỢ</h6>
+            <div class="mb-3">
+              <a href="#" class="text-dark me-3 fs-4"
+                ><i class="fa-brands fa-facebook"></i
+              ></a>
+              <a href="#" class="text-dark me-3 fs-4"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="text-dark me-3 fs-4"
+                ><i class="fa-brands fa-youtube"></i
+              ></a>
+            </div>
+
+            <p class="small text-muted">Đăng ký nhận khuyến mại:</p>
+            <form class="d-flex">
+              <input
+                type="email"
+                class="form-control form-control-sm me-2"
+                placeholder="Email của bạn"
+              />
+              <button class="btn btn-dark btn-sm" type="submit">Đăng ký</button>
+            </form>
+          </div>
+        </div>
+
+        <hr />
+        <div class="row">
+          <div class="col-12 text-center">
+            <p class="mt-1 text-muted small">
+              &copy; 2025.
+              <img
+                src="./assets/img/Logo-Truong-DH-Vinh-VinhUni.webp"
+                alt="Logo"
+                style="width: 20px; height: auto"
+              />
+              Tất cả bản quyền thuộc về VinhUniShop.
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="data.js"></script>
+    <script>
+      const urlParams = new URLSearchParams(window.location.search);
+      const idTuUrl = urlParams.get("id");
+
+      const thongTinSp = products.find((p) => p.id === idTuUrl);
+      if (thongTinSp) {
+        document.getElementById("product-title").innerText = thongTinSp.name;
+        document.getElementById("product-price").innerText = thongTinSp.price;
+        document.getElementById("main-product-img").src = thongTinSp.mainImg;
+        let chuoiMoTa = "";
+        if (Array.isArray(thongTinSp.description)) {
+          thongTinSp.description.forEach((dong) => {
+            chuoiMoTa += `<p class="mb-2">${dong}</p>`;
+          });
+        } else {
+          chuoiMoTa = thongTinSp.description;
+        }
+        document.getElementById("product-desc").innerHTML = chuoiMoTa;
+        let chuoiAnhPhu = "";
+        thongTinSp.thumbs.forEach((anhPhu) => {
+          chuoiAnhPhu += `<img src="${anhPhu}" class="img-fluid thumb mb-3" 
+                        onclick="document.getElementById('main-product-img').src='${anhPhu}'">`;
+        });
+        document.getElementById("thumb-list").innerHTML = chuoiAnhPhu;
+        const sizeArea = document.getElementById("size-area");
+
+        if (thongTinSp.hasSize === true) {
+          sizeArea.style.display = "block";
+        } else {
+          sizeArea.style.display = "none";
+        }
+      } else {
+        document.body.innerHTML = "<h1>Sản phẩm không tồn tại!</h1>";
+      }
+    </script>
+  </body>
+</html>
